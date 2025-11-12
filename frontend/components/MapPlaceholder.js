@@ -1,0 +1,1 @@
+export default function MapPlaceholder(){ return <div className="h-64 bg-gray-200 rounded flex items-center justify-center">Map (replace with Mapbox)</div> }

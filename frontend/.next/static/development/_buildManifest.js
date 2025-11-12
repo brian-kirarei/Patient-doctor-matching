@@ -1,0 +1,1 @@
+self.__BUILD_MANIFEST = {"__rewrites":{"afterFiles":[],"beforeFiles":[],"fallback":[]},"/diagnose":"static/chunks/pages/diagnose.js","/":"static/chunks/pages/index.js","/search":"static/chunks/pages/search.js","/doctors/[id]":"static/chunks/pages/doctors/[id].js","sortedPages":["/diagnose","/","/search","/doctors/[id]"]};self.__BUILD_MANIFEST_CB && self.__BUILD_MANIFEST_CB()
